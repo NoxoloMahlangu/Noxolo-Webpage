@@ -1,0 +1,37 @@
+body {
+   margin-top: 25px;
+  margin-left: 150px;
+  margin-right: 150px;
+  margin-bottom: 25px;
+  background-color: beige;
+}
+
+.services {
+  color: green;
+  font-family: arial;
+  font-weight: bold;
+}
+
+h1 {
+  color: purple;
+  font-weight: bold;
+  text-align: center;
+}
+
+.about_us img {
+  display: block;
+  margin: 0 auto;
+}
+
+h3 {
+  text-align: center;
+}
+
+img {
+  border-radius: 10px;
+}
+
+#projects {
+  width: 300px;
+  height: 200px;
+}
